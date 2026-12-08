@@ -1,0 +1,7 @@
+# original Figma exports (large source files, kept locally)
+screenshots from figma/
+.claude/settings.local.json
+.vercel/
+.DS_Store
+Thumbs.db
+.claude/

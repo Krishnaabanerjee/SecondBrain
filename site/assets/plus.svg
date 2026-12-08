@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 7">
+<circle id="Ellipse 5" cx="22" cy="22" r="21" fill="#FAFAFA" stroke-width="2" stroke="#FAFAFA"/>
+<g id="tabler:plus">
+<path id="Vector" d="M22 15V29M15 22H29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_14)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_14" x1="22" y1="15" x2="22" y2="29" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2093FE"/>
+<stop offset="1" stop-color="#8B1398"/>
+</linearGradient>
+</defs>
+</svg>

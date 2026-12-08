@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SecondBrain — Your AI-powered productivity partner</title>
+  <meta name="description" content="SecondBrain is an AI-powered productivity partner that adapts to the way you work: task management, writing, workflow optimization and idea generation in one place." />
+  <meta name="theme-color" content="#282323" />
+  <meta property="og:title" content="SecondBrain — Your AI-powered productivity partner" />
+  <meta property="og:description" content="From cluttered tasks to crystal-clear focus, our AI adapts to the way you think and work." />
+  <meta property="og:image" content="assets/robot-hero.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-morphing">
+
+  <!-- ============ INTRO (Desktop - 4) ============ -->
+  <div class="intro" id="intro" aria-label="Welcome">
+   <div class="intro__canvas">
+    <img class="intro__glow" src="assets/glow.svg" alt="" aria-hidden="true" />
+    <div class="intro__nav">
+      <nav class="nav-pill" aria-label="Intro navigation">
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#resources" class="has-caret">Resources <img src="assets/chevron.svg" alt="" class="caret" /></a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn-ghost">Sign In</a>
+        <a href="#cta" class="btn-light">Get Started <img src="assets/arrow.svg" alt="" class="i-right" /></a>
+      </div>
+    </div>
+
+    <h1 class="intro__title" aria-label="SecondBrain.">
+      <span class="split">SecondBrain.</span>
+    </h1>
+
+    <img class="intro__robot" src="assets/robot-hero.webp" alt="Futuristic robotic character in a glass helmet" />
+
+    <div class="intro__users">
+      <div class="avatars">
+        <img src="assets/avatar1.png" alt="" /><img src="assets/avatar2.png" alt="" /><img src="assets/avatar3.png" alt="" /><img src="assets/plus.svg" alt="" />
+      </div>
+      <div><strong>16.5 K</strong><span>Active Users</span></div>
+    </div>
+    <p class="intro__tag">// Productivity</p>
+    <div class="intro__stat"><strong data-count="1.2" data-suffix="M">1.2M</strong><span>Tasks completed</span></div>
+    <p class="intro__partner">Your AI-powered productivity partner.</p>
+
+    <button class="scroll-orb" id="enterBtn" aria-label="Scroll down to enter the site">
+      <span>Scroll down</span>
+    </button>
+    <img class="intro__hand" src="assets/hand.png" alt="" aria-hidden="true" />
+    <img class="intro__arrow" src="assets/arrow-down.svg" alt="" aria-hidden="true" />
+   </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header__row">
+      <a href="#top" class="logo">SecondBrain.</a>
+      <nav class="nav-pill" id="mainNav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <div class="dropdown">
+          <button class="has-caret" aria-expanded="false" aria-haspopup="true">Resources <img src="assets/chevron.svg" alt="" class="caret" /></button>
+          <div class="dropdown__menu" role="menu">
+            <a href="#faq" role="menuitem">FAQs</a>
+            <a href="#why" role="menuitem">Why SecondBrain</a>
+            <a href="#results" role="menuitem">Results</a>
+          </div>
+        </div>
+        <a href="#about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn-ghost">Sign In</a>
+        <a href="#cta" class="btn-light">Get Started <img src="assets/arrow.svg" alt="" class="i-right" /></a>
+      </div>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- scroll distance for the splash -> hero morph -->
+    <div class="intro-spacer" id="introSpacer" aria-hidden="true"></div>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="about">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <img class="hero__robot" src="assets/robot-hero.webp" alt="" aria-hidden="true" />
+
+      <div class="container hero__inner">
+        <div class="badge-ring hero__badge" data-anim="pop">
+          <strong data-count="1.2" data-suffix="M">1.2M</strong>
+          <span>Tasks completed</span>
+        </div>
+
+        <h2 class="hero__title">
+          <span class="line"><span class="w muted">Your</span> <span class="w pill"><span class="pill__bg"></span><span>AI-powered</span></span></span>
+          <span class="line"><span class="w">productivity</span> <span class="w">partner</span></span>
+          <span class="line"><span class="w muted">that</span> <span class="w muted">adapts</span> <span class="w muted">to</span> <span class="w muted">the</span> <span class="w muted">way</span></span>
+          <span class="line"><span class="w muted">you</span> <span class="w muted">work</span></span>
+        </h2>
+
+        <div class="hero__users" data-anim="fade">
+          <div class="avatars">
+            <img src="assets/avatar1.png" alt="" /><img src="assets/avatar2.png" alt="" /><img src="assets/avatar3.png" alt="" /><span class="plus-chip">+</span>
+          </div>
+          <div><strong>16.5 K</strong><span>Active Users</span></div>
+        </div>
+
+        <div class="hero__ctas" data-anim="fade">
+          <a href="#cta" class="btn-grad">Try It Free <svg viewBox="0 0 24 24" class="i"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"/></svg></a>
+          <a href="#how" class="btn-outline-grad"><span>Watch Demo</span> <svg viewBox="0 0 24 24" class="i play"><defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#2093fe"/><stop offset="1" stop-color="#ec3f5a"/></linearGradient></defs><circle cx="12" cy="12" r="10" fill="url(#pg)"/><path d="M10 8l6 4-6 4z" fill="#fff"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRANSFORM / FEATURES (Component 6) ============ -->
+    <section class="features" id="features">
+      <div class="features__pin">
+        <div class="features__glow" aria-hidden="true"></div>
+        <div class="container features__head">
+          <h2 class="h-section">Transform Your Workflow<br />with AI Integration</h2>
+          <a href="#why" class="btn-light">Explore More <img src="assets/arrow.svg" alt="" class="i-right" /></a>
+        </div>
+
+        <div class="stage" id="featureStage">
+          <div class="folder-back" aria-hidden="true"></div>
+          <div class="fcards">
+            <article class="fcard" data-i="0">
+              <div class="fcard__icon"><svg viewBox="0 0 64 64"><use href="#ico-clip"/></svg></div>
+              <h3>Your AI Task Manager</h3>
+              <p>Turn messy to-dos into a smart, structured task list in seconds.</p>
+              <a href="#why" class="explore">Explore <span><svg viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"/></svg></span></a>
+            </article>
+            <article class="fcard" data-i="1">
+              <div class="fcard__icon"><svg viewBox="0 0 64 64"><use href="#ico-clip"/></svg></div>
+              <h3>Your AI Writing Assistant</h3>
+              <p>Draft emails, notes, or reports that sound sharp and professional instantly.</p>
+              <a href="#why" class="explore">Explore <span><svg viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"/></svg></span></a>
+            </article>
+            <article class="fcard" data-i="2">
+              <div class="fcard__icon"><svg viewBox="0 0 64 64"><use href="#ico-clip"/></svg></div>
+              <h3>Workflow Optimizer</h3>
+              <p>Let AI streamline your day, automate routines and highlight priorities.</p>
+              <a href="#why" class="explore">Explore <span><svg viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"/></svg></span></a>
+            </article>
+            <article class="fcard" data-i="3">
+              <div class="fcard__icon"><svg viewBox="0 0 64 64"><use href="#ico-clip"/></svg></div>
+              <h3>Idea Generator</h3>
+              <p>Brainstorm faster with AI that expands ideas into clear, actionable plans.</p>
+              <a href="#why" class="explore">Explore <span><svg viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"/></svg></span></a>
+            </article>
+          </div>
+          <div class="folder">
+            <svg class="folder__shape" viewBox="0 0 786 500" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2394ff"/><stop offset="1" stop-color="#1f6ed3"/></linearGradient>
+              </defs>
+              <path fill="url(#fg)" d="M0,24 Q0,0 24,0 L238,0 Q252,0 257,13 L298,128 Q303,140 316,140 L470,140 Q483,140 488,128 L529,13 Q534,0 548,0 L762,0 Q786,0 786,24 L786,476 Q786,500 762,500 L24,500 Q0,500 0,476 Z"/>
+            </svg>
+            <div class="folder__stat folder__stat--a"><strong data-count="10" data-suffix="x">10x</strong><span>Faster Workflows</span></div>
+            <div class="folder__stat folder__stat--b"><strong data-count="100" data-suffix="+">100+</strong><span>Hours Saved Monthly</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ORGANIZE (Component 7) ============ -->
+    <section class="organize" id="resources">
+      <div class="container organize__row">
+        <div class="organize__copy">
+          <h2 class="h-display reveal-lines">Organize, Write,<br />&amp; Optimize with<br />the power of AI.</h2>
+          <p data-anim="fade">A smarter way to work. From turning messy notes into structured tasks, to generating sharp content and optimizing your workflow, AI adapts to the way you think, so you can focus on what matters most.</p>
+          <div class="hero__ctas" data-anim="fade">
+            <a href="#cta" class="btn-grad">Try It Free <svg viewBox="0 0 24 24" class="i"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"/></svg></a>
+            <a href="#how" class="btn-outline-grad"><span>Watch Demo</span> <svg viewBox="0 0 24 24" class="i play"><circle cx="12" cy="12" r="10" fill="url(#pg)"/><path d="M10 8l6 4-6 4z" fill="#fff"/></svg></a>
+          </div>
+        </div>
+        <div class="organize__art">
+          <div class="organize__bg" aria-hidden="true"></div>
+          <img src="assets/robot-pink.webp" width="1040" height="1327" alt="Friendly AI assistant character with headphones" class="organize__robot" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US (Component 8) ============ -->
+    <section class="why" id="why">
+      <div class="why__band" aria-hidden="true"></div>
+      <div class="container why__inner">
+        <h2 class="h-section why__title">Why Choose Us</h2>
+        <p class="why__sub">From smart task management to idea generation, we help you work faster, sharper, and with more focus, powered by AI that adapts to your needs.</p>
+        <div class="why__grid">
+          <div class="why__glow" aria-hidden="true"></div>
+          <img src="assets/robot-boy.webp" width="759" height="1384" alt="AI character standing with arms crossed" class="why__robot" />
+          <div class="why__item" style="--x:0;--y:0">
+            <svg viewBox="0 0 24 24" class="gi"><use href="#ico-brain"/></svg>
+            <h3>Smart Organization</h3>
+            <p>Turn chaos into clarity. Our AI Task Manager keeps everything structured and easy to track.</p>
+          </div>
+          <div class="why__item" style="--x:1;--y:0">
+            <svg viewBox="0 0 24 24" class="gi"><use href="#ico-hourglass"/></svg>
+            <h3>Save Time Daily</h3>
+            <p>Automate repetitive tasks and free up hours for what truly matters.</p>
+          </div>
+          <div class="why__item" style="--x:0;--y:1">
+            <svg viewBox="0 0 24 24" class="gi"><use href="#ico-bulb"/></svg>
+            <h3>Creative Boost</h3>
+            <p>Generate fresh ideas and polished writing in seconds with your AI assistant.</p>
+          </div>
+          <div class="why__item" style="--x:1;--y:1">
+            <svg viewBox="0 0 24 24" class="gi"><use href="#ico-target"/></svg>
+            <h3>All-in-One Platform</h3>
+            <p>One hub for tasks, writing, workflows, and brainstorming. No need to juggle multiple tools.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK SMARTER (Component 9) ============ -->
+    <section class="smarter" id="results">
+      <div class="smarter__glow" aria-hidden="true"></div>
+      <div class="container smarter__row">
+        <div class="smarter__art">
+          <img src="assets/hand-phone.webp" width="892" height="1232" alt="Hand holding a phone running SecondBrain" class="smarter__img" />
+        </div>
+        <div class="smarter__copy">
+          <h2 class="h-display reveal-lines">Work Smarter,<br />Not Harder</h2>
+          <ul class="bullets">
+            <li><i></i><div><h3>40% Faster Task Completion</h3><p>AI organizes priorities so you finish more in less time.</p></div></li>
+            <li><i></i><div><h3>3x Better Writing Output</h3><p>Clear, concise drafts in seconds. No writer's block.</p></div></li>
+            <li><i></i><div><h3>24/7 Idea Generation</h3><p>Never run out of inspiration, AI sparks creativity anytime.</p></div></li>
+            <li><i></i><div><h3>Seamless Workflows</h3><p>Integrate, automate, and optimize without extra effort.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS (Component 10) ============ -->
+    <section class="how" id="how">
+      <div class="how__pin">
+        <h2 class="h-section how__title">How It Works</h2>
+        <div class="steps" id="steps">
+          <svg class="steps__arrows" viewBox="0 0 1240 420" preserveAspectRatio="none" aria-hidden="true">
+            <defs><marker id="ah" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M1,1 L8,5 L1,9" fill="none" stroke="#fafafa" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+            <path class="arw" d="M150,330 C170,385 230,395 290,365" marker-end="url(#ah)"/>
+            <path class="arw" d="M440,55 C470,10 530,5 570,30" marker-end="url(#ah)"/>
+            <path class="arw" d="M760,330 C790,385 850,395 900,360" marker-end="url(#ah)"/>
+            <path class="arw" d="M1050,55 C1080,10 1140,5 1180,30" marker-end="url(#ah)"/>
+          </svg>
+          <article class="step" data-i="0"><span class="step__tag">Step 1</span><h3>Connect</h3><p>Share your needs, and we'll understand your goals.</p></article>
+          <article class="step" data-i="1"><span class="step__tag">Step 2</span><h3>Create</h3><p>Our team crafts tailored solutions designed just for you.</p></article>
+          <article class="step" data-i="2"><span class="step__tag">Step 3</span><h3>Deliver</h3><p>Experience seamless results that drive real value.</p></article>
+          <article class="step" data-i="3"><span class="step__tag">Step 4</span><h3>Support</h3><p>We stay with you even after delivery to ensure long-term impact.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ (Component 11) ============ -->
+    <section class="faq" id="faq">
+      <div class="container faq__row">
+        <div class="faq__intro">
+          <h2 class="grad-text faq__title">Frequently<br />Asked<br />Questions</h2>
+          <p>Check out our FAQ to see if your question has already been answered.</p>
+        </div>
+        <div class="accordion" id="accordion">
+          <div class="acc is-open">
+            <button class="acc__q" aria-expanded="true">Do I need technical skills to use this platform?<i></i></button>
+            <div class="acc__a"><p>Not at all! Everything is designed to be intuitive and beginner-friendly.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" aria-expanded="false">Is my data secure?<i></i></button>
+            <div class="acc__a"><p>Yes. Your data is encrypted in transit and at rest, and it is never used to train shared models. You stay in control and can export or delete it at any time.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" aria-expanded="false">Can teams collaborate?<i></i></button>
+            <div class="acc__a"><p>Absolutely. Share task lists, drafts and workflows with your team, assign owners and keep everyone aligned in one shared workspace.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" aria-expanded="false">What makes this different from other AI tools?<i></i></button>
+            <div class="acc__a"><p>SecondBrain brings tasks, writing, workflows and brainstorming into one hub, and it learns the way you think, so you don't have to juggle multiple tools.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA (Component 12) ============ -->
+    <section class="cta" id="cta">
+      <div class="cta__glow" aria-hidden="true"></div>
+      <div class="container cta__wrap">
+        <div class="cta__type" aria-label="Ready to Transform Your Productivity?">
+          <div class="cta__l1"><span class="t-ready">Ready</span><span class="t-to">to</span></div>
+          <div class="cta__l2"><span class="t-transform">Transform</span></div>
+          <div class="cta__l3"><span class="t-your">Your</span><span class="t-prod">Productivity?</span></div>
+          <img src="assets/robot-purple.webp" width="600" height="1147" alt="" aria-hidden="true" class="cta__robot" />
+          <div class="cta__l2 cta__l2--outline" aria-hidden="true"><span class="t-transform">Transform</span></div>
+        </div>
+        <div class="cta__card">
+          <p>Unlock the power of AI and get more done in less time.</p>
+          <div class="cta__btns">
+            <a href="#" class="btn-dark">Get Started Now <svg viewBox="0 0 24 24" class="i"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"/></svg></a>
+            <a href="mailto:hello@example.com" class="btn-white"><svg viewBox="0 0 24 24" class="i"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Contact US</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__row">
+        <div class="footer__links">
+          <ul><li><a href="#about">About us</a></li><li><a href="#how">How it works</a></li><li><a href="#resources">Resources</a></li><li><a href="#">Blog</a></li><li><a href="#cta">Contact us</a></li></ul>
+          <ul><li><a href="#">Support</a></li><li><a href="#">Knowledge base</a></li><li><a href="#faq">FAQs</a></li><li><a href="#">Query</a></li></ul>
+          <ul><li><a href="#">Careers</a></li><li><a href="#">Our team</a></li><li><a href="#">Communities</a></li><li><a href="#">Collaborations</a></li><li><a href="#">Privacy Policy</a></li></ul>
+        </div>
+        <div class="subscribe">
+          <h3>Subscribe</h3>
+          <p>Join our community to stay updated</p>
+          <form class="subscribe__form" id="subForm" novalidate>
+            <label for="email" class="sr-only">Email address</label>
+            <input id="email" type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="subscribe__msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__brand">
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 8c0-1.6-.4-3-1.6-4.2C18.3 2.6 16.8 2.2 15.2 2.2c-1.7-.1-6.7-.1-8.4 0-1.6 0-3 .4-4.2 1.6C1.4 5 1 6.4 1 8c-.1 1.7-.1 6.7 0 8.4 0 1.6.4 3 1.6 4.2 1.2 1.2 2.6 1.5 4.2 1.6 1.7.1 6.7.1 8.4 0 1.6 0 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2.1-1.7.1-6.7 0-8.4z"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.6a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.6.2-1.2.2-1.9.1a4.1 4.1 0 0 0 3.8 2.8A8.2 8.2 0 0 1 2 18.3 11.6 11.6 0 0 0 8.3 20c7.5 0 11.7-6.2 11.7-11.7v-.5c.8-.5 1.5-1.2 2-2z"/></svg></a>
+          </div>
+          <a href="#top" class="logo">SecondBrain.</a>
+        </div>
+        <hr />
+        <div class="footer__legal">
+          <p>Copyright 2025 Secondbrain. All Rights Reserved.</p>
+          <div><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2093fe"/><stop offset="1" stop-color="#ec3f5a"/></linearGradient>
+      <linearGradient id="icg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8cff"/><stop offset="1" stop-color="#7a3ce0"/></linearGradient>
+    </defs>
+    <symbol id="ico-clip" viewBox="0 0 64 64">
+      <g fill="none" stroke="url(#icg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="12" y="10" width="34" height="46" rx="5"/>
+        <rect x="22" y="5" width="14" height="9" rx="2.5"/>
+        <path d="M19 24l2.5 2.5L26 22M30 24h10M19 34l2.5 2.5L26 32M30 34h10M19 44l2.5 2.5L26 42M30 44h6"/>
+        <circle cx="47" cy="48" r="7"/><path d="M47 37.5v3M47 55.5v3M36.5 48h3M54.5 48h3M39.6 40.6l2.1 2.1M52.3 53.3l2.1 2.1M39.6 55.4l2.1-2.1M52.3 42.7l2.1-2.1"/>
+        <circle cx="47" cy="48" r="2.5"/>
+      </g>
+    </symbol>
+    <symbol id="ico-brain" viewBox="0 0 24 24"><path fill="none" stroke="url(#ig)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 5a3 3 0 0 0-5.6-1.4A3 3 0 0 0 3.5 8 3 3 0 0 0 4 13.6 3.5 3.5 0 0 0 8 19a2.5 2.5 0 0 0 4 1V5zm0 0a3 3 0 0 1 5.6-1.4A3 3 0 0 1 20.5 8a3 3 0 0 1-.5 5.6A3.5 3.5 0 0 1 16 19a2.5 2.5 0 0 1-4 1M9 9h1.5M14.5 12H16M9 14.5h1.5"/></symbol>
+    <symbol id="ico-hourglass" viewBox="0 0 24 24"><path fill="none" stroke="url(#ig)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M6 3h12M6 21h12M7 3c0 5 5 5.5 5 9s-5 4-5 9M17 3c0 5-5 5.5-5 9s5 4 5 9M9.5 18.5h5"/></symbol>
+    <symbol id="ico-bulb" viewBox="0 0 24 24"><path fill="none" stroke="url(#ig)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM18.5 2.5l-1 1.5M20.5 6h-1.6"/></symbol>
+    <symbol id="ico-target" viewBox="0 0 24 24"><g fill="none" stroke="url(#ig)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/><path d="M13 11l6-6M17 3v2.5h2.5"/></g></symbol>
+  </svg>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
