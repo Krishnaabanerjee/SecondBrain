@@ -20,4 +20,4 @@ The compressed images in `site/assets/` were made from the original Figma export
 Any static host works. The publish directory is `site`.
 - **Vercel:** `cd site` then `npx vercel --prod`
 - **Netlify:** drag the `site` folder onto https://app.netlify.com/drop
-- **GitHub Pages:** needs a GitHub Actions workflow that publishes the `site` folder
+- **GitHub Pages:** automatic: `.github/workflows/pages.yml` publishes the `site` folder on every push to `main` (set Settings > Pages > Source to "GitHub Actions" once)
