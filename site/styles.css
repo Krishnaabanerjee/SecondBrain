@@ -368,9 +368,10 @@ ul { list-style: none; margin: 0; padding: 0; }
 .cta__wrap { position: relative; }
 .cta__type { position: relative; font-family: var(--font-display); font-weight: 600; line-height: 1.05; height: 640px; }
 .cta__l1, .cta__l2, .cta__l3 { position: absolute; display: flex; align-items: baseline; white-space: nowrap; }
-.cta__l1 { left: -9px; top: 25px; }
+.cta__l1 { left: -9px; top: 25px; width: calc(100% + 9px); }
 .t-ready { font-size: clamp(64px, 12.5vw, 180px); color: var(--ink); letter-spacing: -.01em; }
-.t-to { font-size: clamp(28px, 4.4vw, 64px); margin-left: .5em; color: var(--ink); }
+/* sits just right of the character (character is centred), as in the design */
+.t-to { font-size: clamp(28px, 4.4vw, 64px); margin-left: auto; margin-right: calc(50% - 146px - 1.7em); color: var(--ink); }
 .cta__l2 { left: 27%; top: 235px; z-index: 1; }
 .t-transform { font-size: clamp(64px, 11vw, 160px); color: var(--pink); letter-spacing: -.01em; }
 .cta__l2--outline { z-index: 3; pointer-events: none; }
@@ -465,6 +466,8 @@ ul { list-style: none; margin: 0; padding: 0; }
   .cta__type { height: auto; padding-bottom: 20px; display: grid; }
   .cta__l1, .cta__l2, .cta__l3 { position: relative; left: auto; top: auto; flex-wrap: wrap; }
   .cta__l2--outline { display: none; }
+  .cta__l1 { width: auto; }
+  .t-to { margin: 0 0 0 .5em; }
   .cta__robot { position: relative; left: auto; translate: none; margin: 10px auto -20px; width: min(260px, 80%); order: 4; }
   .cta__card { margin-top: 0; padding: 48px 28px; }
 }
