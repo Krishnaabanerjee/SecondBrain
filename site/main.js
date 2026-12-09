@@ -388,8 +388,7 @@
       .to(arrows, { autoAlpha: 1, strokeDashoffset: 0, duration: .4, stagger: .12, ease: 'none' }, .9);
     return () => gsap.set([steps, arrows], { clearProps: 'all' });
   });
-  /* heading fades in once and then stays put, even when scrolling back up */
-  gsap.from('.how__title', { y: 50, autoAlpha: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: '.how', start: 'top 75%', once: true } });
+  /* the "How It Works" heading is deliberately not animated, so it can never be hidden */
   mm.add('(max-width: 900px)', () => {
     gsap.from('.step', { y: 60, autoAlpha: 0, duration: .9, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: '.steps', start: 'top 85%' } });
   });
