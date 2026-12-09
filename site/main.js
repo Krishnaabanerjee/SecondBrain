@@ -384,11 +384,12 @@
       defaults: { ease: 'power2.inOut' },
       scrollTrigger: { trigger: '.how__pin', start: 'top top', end: '+=120%', pin: true, scrub: 1, anticipatePin: 1, invalidateOnRefresh: true }
     });
-    tl.fromTo('.how__title', { y: 60, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .3 }, 0)
-      .to(steps, { x: i => (finalLeft[i] * k()) - (W() / 2 - 167), y: i => finalTop[i] * k(), rotate: 0, duration: 1, stagger: .05 }, .1)
+    tl.to(steps, { x: i => (finalLeft[i] * k()) - (W() / 2 - 167), y: i => finalTop[i] * k(), rotate: 0, duration: 1, stagger: .05 }, .1)
       .to(arrows, { autoAlpha: 1, strokeDashoffset: 0, duration: .4, stagger: .12, ease: 'none' }, .9);
     return () => gsap.set([steps, arrows], { clearProps: 'all' });
   });
+  /* heading fades in once and then stays put, even when scrolling back up */
+  gsap.from('.how__title', { y: 50, autoAlpha: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: '.how', start: 'top 75%', once: true } });
   mm.add('(max-width: 900px)', () => {
     gsap.from('.step', { y: 60, autoAlpha: 0, duration: .9, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: '.steps', start: 'top 85%' } });
   });
