@@ -23,8 +23,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
+      # stamp the CSS/JS links with the commit, so a browser can never pair a new page with old cached styles
+      - name: Version asset links
+        run: |
+          cp -r site _site
+          sed -i "s#styles.css\"#styles.css?v=${GITHUB_SHA::8}\"#; s#main.js\"#main.js?v=${GITHUB_SHA::8}\"#" _site/index.html
+          grep -E 'styles.css|main.js' _site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v5
