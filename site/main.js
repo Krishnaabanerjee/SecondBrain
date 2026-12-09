@@ -31,6 +31,8 @@
   };
 
   /* ---------- in-page anchor links ---------- */
+  /* links without a destination do nothing (also covers cloned/ghost copies) */
+  document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href="#"]'); if (a) e.preventDefault(); });
   $$('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const id = a.getAttribute('href');
